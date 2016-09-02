@@ -3,6 +3,9 @@
 ## Tools
 * VS code plugin https://github.com/Microsoft/vscode-react-native (must have)
 
+## Documentation
+* [layout-props](https://facebook.github.io/react-native/docs/layout-props.html)
+
 
 ## Videos
 * [react-native-fundamentals](https://egghead.io/courses/react-native-fundamentals) (Paid)
