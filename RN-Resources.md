@@ -1,5 +1,8 @@
 # Resources for React Native
 
+## Tools
+* VS code plugin https://github.com/Microsoft/vscode-react-native (must have)
+
 
 ## Videos
 * RN https://egghead.io/courses/react-native-fundamentals (Paid)
